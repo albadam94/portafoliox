@@ -175,30 +175,12 @@
     "proyectosLabel": "Algunos proyectos que diseñé son:",
     "items": [
       {
-        "titulo": "Diseñador UX/UI — Desarrollador Frontend",
-        "empresa": "We Are Angular",
+        "titulo": "AI Product Design Expert",
+        "empresa": "Mercor",
         "descripcion": [
-          "Diseñé y desarrollé sitios web en WordPress para proyectos como NUI Experience y Afroproyectos, asegurando una experiencia de usuario intuitiva y alineada con los objetivos de negocio.",
-          "Lideré la implementación frontend en CANVAS LMS para un proyecto de educación agrícola dirigido a usuarios de El Salvador, Honduras y Guatemala, participando en el diseño de experiencia de usuario, integración y obtención de datos mediante APIs, creación de módulos de aprendizaje, gestión de registros CSV e implementación de interfaces utilizando HTML y CSS.",
-          "Realicé pruebas de usabilidad en colaboración con el equipo de Learning Experience para evaluar la interacción de los agricultores con la plataforma e identificar oportunidades de mejora en la experiencia de usuario.",
-          "Diseñé flujos de usuario, flujos de tareas y casos de uso para el sistema de aprendizaje PRM y sus cursos, optimizando los recorridos de los usuarios y facilitando el cumplimiento de los objetivos de aprendizaje.",
-          "Apoyé los procesos de diseño y prototipado mediante la creación y actualización de interfaces en Figma, colaborando posteriormente en su implementación dentro de la plataforma mediante HTML y CSS para garantizar consistencia entre diseño y desarrollo."
-        ]
-      },
-      {
-        "titulo": "Project Manager",
-        "empresa": "Ministerio TIC | Innpulsa | Universidad ICESI",
-        "descripcion": [
-          "Líder de proyecto Mid Level, encargado de gestionar las actividades necesarias que debían realizar los diseñadores y desarrolladores, para entregar en los tiempos establecidos los 74 productos mínimos viables que hicieron parte del Ciclo 2 del Proyecto Apps.Co — Fase Producto Digital."
-        ]
-      },
-      {
-        "titulo": "Freelance",
-        "empresa": "Independiente",
-        "descripcion": [
-          "Prestación de servicios en consultoría UX, diseño de experiencia de usuario, creación de marca para empresas, profesionales e instituciones, ayudando a escalar y comprender las necesidades de los usuarios mediante el diseño de productos y servicios digitales.",
-          "Diseño de marca y de empaque Ecocomfort, empresa de productos para el hogar de fabricación artesanal.",
-          "Diseño UX/UI de la app web Playme del sector entretenimiento de contenidos. Diseño de flujos, UI KIT, componentes, dashboard de estadísticas y pagos."
+          "Evaluar y comparar diseños UI/UX generados por IA frente a estándares de diseño, proporcionando retroalimentación estructurada para mejorar la calidad y alineación de los modelos de empresas líderes en inteligencia artificial.",
+          "Aplicar análisis comparativos y marcos de evaluación y puntuación para valorar los resultados de diseño en aspectos como usabilidad, accesibilidad y jerarquía visual.",
+          "Colaborar con un equipo global de investigadores y diseñadores de IA para establecer estándares fundamentales de evaluación UX, proporcionando datos especializados de RLHF (Reinforcement Learning from Human Feedback) necesarios para entrenar y alinear modelos de IA de próxima generación."
         ]
       },
       {
@@ -241,6 +223,33 @@
             "nombre": "Kognitiiv AI (SaaS)",
             "url": "https://www.figma.com/design/8i2iDmf3YPZlwjV21vyNjP/Kognitiiv-SaaS?node-id=0-1&t=BC7LlJrJuWLShXFx-1"
           }
+        ]
+      },
+      {
+        "titulo": "Project Manager",
+        "empresa": "Ministerio TIC | Innpulsa | Universidad ICESI",
+        "descripcion": [
+          "Líder de proyecto Mid Level, encargado de gestionar las actividades necesarias que debían realizar los diseñadores y desarrolladores, para entregar en los tiempos establecidos los 74 productos mínimos viables que hicieron parte del Ciclo 2 del Proyecto Apps.Co — Fase Producto Digital."
+        ]
+      },
+      {
+        "titulo": "Freelance",
+        "empresa": "Independiente",
+        "descripcion": [
+          "Prestación de servicios en consultoría UX, diseño de experiencia de usuario, creación de marca para empresas, profesionales e instituciones, ayudando a escalar y comprender las necesidades de los usuarios mediante el diseño de productos y servicios digitales.",
+          "Diseño de marca y de empaque Ecocomfort, empresa de productos para el hogar de fabricación artesanal.",
+          "Diseño UX/UI de la app web Playme del sector entretenimiento de contenidos. Diseño de flujos, UI KIT, componentes, dashboard de estadísticas y pagos."
+        ]
+      },
+      {
+        "titulo": "Diseñador UX/UI — Desarrollador Frontend",
+        "empresa": "We Are Angular",
+        "descripcion": [
+          "Diseñé y desarrollé sitios web en WordPress para proyectos como NUI Experience y Afroproyectos, asegurando una experiencia de usuario intuitiva y alineada con los objetivos de negocio.",
+          "Lideré la implementación frontend en CANVAS LMS para un proyecto de educación agrícola dirigido a usuarios de El Salvador, Honduras y Guatemala, participando en el diseño de experiencia de usuario, integración y obtención de datos mediante APIs, creación de módulos de aprendizaje, gestión de registros CSV e implementación de interfaces utilizando HTML y CSS.",
+          "Realicé pruebas de usabilidad en colaboración con el equipo de Learning Experience para evaluar la interacción de los agricultores con la plataforma e identificar oportunidades de mejora en la experiencia de usuario.",
+          "Diseñé flujos de usuario, flujos de tareas y casos de uso para el sistema de aprendizaje PRM y sus cursos, optimizando los recorridos de los usuarios y facilitando el cumplimiento de los objetivos de aprendizaje.",
+          "Apoyé los procesos de diseño y prototipado mediante la creación y actualización de interfaces en Figma, colaborando posteriormente en su implementación dentro de la plataforma mediante HTML y CSS para garantizar consistencia entre diseño y desarrollo."
         ]
       }
     ]

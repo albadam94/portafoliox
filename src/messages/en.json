@@ -175,30 +175,12 @@
     "proyectosLabel": "Some projects I've designed:",
     "items": [
       {
-        "titulo": "UX/UI Designer — Frontend Developer",
-        "empresa": "We Are Angular",
+        "titulo": "AI Product Design Expert",
+        "empresa": "Mercor",
         "descripcion": [
-          "Designed and developed WordPress websites for projects such as NUI Experience and Afroproyectos, ensuring an intuitive user experience aligned with business goals.",
-          "Led frontend implementation on CANVAS LMS for an agricultural education project aimed at users in El Salvador, Honduras and Guatemala, taking part in user experience design, API integration and data retrieval, creation of learning modules, CSV record management, and interface implementation using HTML and CSS.",
-          "Conducted usability testing alongside the Learning Experience team to evaluate how farmers interacted with the platform and identify opportunities to improve the user experience.",
-          "Designed user flows, task flows and use cases for the PRM learning system and its courses, optimizing user journeys and supporting the fulfillment of learning objectives.",
-          "Supported design and prototyping processes by creating and updating interfaces in Figma, later collaborating on their implementation on the platform using HTML and CSS to ensure consistency between design and development."
-        ]
-      },
-      {
-        "titulo": "Project Manager",
-        "empresa": "Ministry of ICT | Innpulsa | Universidad ICESI",
-        "descripcion": [
-          "Mid-level project lead, responsible for managing the activities carried out by designers and developers to deliver, within the established timelines, the 74 minimum viable products that were part of Cycle 2 of the Apps.Co Project — Digital Product Phase."
-        ]
-      },
-      {
-        "titulo": "Freelance",
-        "empresa": "Independent",
-        "descripcion": [
-          "Provided UX consulting services, user experience design, and brand creation for companies, professionals and institutions, helping them scale and understand user needs through the design of digital products and services.",
-          "Brand and packaging design for Ecocomfort, a company producing handmade household goods.",
-          "UX/UI design of the Playme web app in the content entertainment sector. Designed flows, UI kit, components, and statistics and payments dashboard."
+          "Evaluate and compare AI-generated UI/UX designs against design standards, providing structured feedback to improve the quality and alignment of models from leading artificial intelligence companies.",
+          "Apply comparative analysis and evaluation and scoring frameworks to assess design outputs on aspects such as usability, accessibility and visual hierarchy.",
+          "Collaborate with a global team of AI researchers and designers to establish foundational UX evaluation standards, providing the specialized RLHF (Reinforcement Learning from Human Feedback) data needed to train and align next-generation AI models."
         ]
       },
       {
@@ -241,6 +223,33 @@
             "nombre": "Kognitiiv AI (SaaS)",
             "url": "https://www.figma.com/design/8i2iDmf3YPZlwjV21vyNjP/Kognitiiv-SaaS?node-id=0-1&t=BC7LlJrJuWLShXFx-1"
           }
+        ]
+      },
+      {
+        "titulo": "Project Manager",
+        "empresa": "Ministry of ICT | Innpulsa | Universidad ICESI",
+        "descripcion": [
+          "Mid-level project lead, responsible for managing the activities carried out by designers and developers to deliver, within the established timelines, the 74 minimum viable products that were part of Cycle 2 of the Apps.Co Project — Digital Product Phase."
+        ]
+      },
+      {
+        "titulo": "Freelance",
+        "empresa": "Independent",
+        "descripcion": [
+          "Provided UX consulting services, user experience design, and brand creation for companies, professionals and institutions, helping them scale and understand user needs through the design of digital products and services.",
+          "Brand and packaging design for Ecocomfort, a company producing handmade household goods.",
+          "UX/UI design of the Playme web app in the content entertainment sector. Designed flows, UI kit, components, and statistics and payments dashboard."
+        ]
+      },
+      {
+        "titulo": "UX/UI Designer — Frontend Developer",
+        "empresa": "We Are Angular",
+        "descripcion": [
+          "Designed and developed WordPress websites for projects such as NUI Experience and Afroproyectos, ensuring an intuitive user experience aligned with business goals.",
+          "Led frontend implementation on CANVAS LMS for an agricultural education project aimed at users in El Salvador, Honduras and Guatemala, taking part in user experience design, API integration and data retrieval, creation of learning modules, CSV record management, and interface implementation using HTML and CSS.",
+          "Conducted usability testing alongside the Learning Experience team to evaluate how farmers interacted with the platform and identify opportunities to improve the user experience.",
+          "Designed user flows, task flows and use cases for the PRM learning system and its courses, optimizing user journeys and supporting the fulfillment of learning objectives.",
+          "Supported design and prototyping processes by creating and updating interfaces in Figma, later collaborating on their implementation on the platform using HTML and CSS to ensure consistency between design and development."
         ]
       }
     ]
