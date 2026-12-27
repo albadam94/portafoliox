@@ -25,60 +25,88 @@
     "verProyecto": "View Project",
     "items": [
       {
+        "slug": "asavirtual",
         "title": "ASAVirtual Project",
         "description": "Design and implementation of interfaces and learning content for farmers in Central America, experience design, learning experience, HTML and CSS implementation in Canvas LMS",
         "imageUrl": "/asavirtualweb.webp",
         "link": "https://www.behance.net/gallery/188355743/Proyecto-ASAVirtual",
-        "tags": ["Product Design", "Frontend Development"]
+        "tags": [
+          "Product Design",
+          "Frontend Development"
+        ]
       },
-       {
+      {
+        "slug": "stryde",
         "title": "Stryde Ecommerce",
         "description": "Figma design of a sportswear ecommerce store, brand design, UX/UI design, frontend development with Claude AI.",
         "imageUrl": "/strydeweb.webp",
         "link": "https://ecommerce-stryde.vercel.app/",
-        "tags": ["Brand Design", "Product Design", "Frontend Development"]
+        "tags": [
+          "Brand Design",
+          "Product Design",
+          "Frontend Development"
+        ]
       },
       {
+        "slug": "bancolombia",
         "title": "Bank Design Bancolombia",
         "description": "UX/UI design challenge to improve the user experience for elderly people using Bancolombia's virtual branch on the Web version",
         "imageUrl": "/bancolombiaweb.webp",
         "link": "https://www.behance.net/gallery/180569665/Bank-Design-2023-Bancolombia",
-        "tags": ["Product Design"]
+        "tags": [
+          "Product Design"
+        ]
       },
       {
+        "slug": "kognitiiv",
         "title": "Kognitiiv AI SaaS",
         "description": "Digital product design based on an AI brain divided into areas that each respond to a specific function, such as IT support, call agent, marketing and sales, among other features.",
         "imageUrl": "/Kognittivweb.webp",
         "link": "https://www.figma.com/design/8i2iDmf3YPZlwjV21vyNjP/Kognitiiv-SaaS?node-id=0-1&t=BC7LlJrJuWLShXFx-1",
-        "tags": ["Product Design"]
+        "tags": [
+          "Product Design"
+        ]
       },
       {
+        "slug": "integrationsocial",
         "title": "Integration social",
         "description": "UI design for a website offering all-in-one communication services, helping companies centralize customer communication via SMS, email, calls and social media in one place.",
         "imageUrl": "/integrationmockupweb.webp",
         "link": "https://integrationsocial.com/",
-        "tags": ["UX/UI Design"]
+        "tags": [
+          "UX/UI Design"
+        ]
       },
       {
+        "slug": "fluity",
         "title": "Fluity Fintech App",
         "description": "Design of a Fintech app for managing personal finances, cryptocurrency investments, bank transfers and service payments",
         "imageUrl": "/fluityweb.webp",
         "link": "https://www.behance.net/gallery/218209629/Fluity-Fintech-App",
-        "tags": ["Product Design"]
+        "tags": [
+          "Product Design"
+        ]
       },
       {
-        "title": "Tactiq Bizzell",
-        "description": "UI design for a landing page offering innovative solutions in personnel management, logistics, communications, strategic consulting and advanced technology for federal agencies",
-        "imageUrl": "/tactiqbizellweb.webp",
-        "link": "https://www.tactiq-bizzell.us/",
-        "tags": ["UX/UI Design"]
+        "slug": "statera",
+        "title": "Statera Systems Solutions",
+        "description": "UI design for the website of Statera Systems Solutions (Triple-S), a company that delivers technology services and solutions for mission-critical operations, breaking down technology silos to balance systems and improve their performance.",
+        "imageUrl": "/stateraweb.webp",
+        "link": "https://www.staterallc.com/",
+        "tags": [
+          "UX/UI Design"
+        ]
       },
       {
         "title": "NUÍ App",
         "description": "UI design and WordPress frontend development for a landing page offering app-based solutions for the food service industry",
         "imageUrl": "/nuiweb.webp",
         "link": "https://nuiapp.netlify.app/",
-        "tags": ["UX/UI Design", "Frontend Development"]
+        "tags": [
+          "UX/UI Design",
+          "Frontend Development"
+        ],
+        "slug": "nui"
       }
     ]
   },
@@ -104,7 +132,9 @@
       "Web Development"
     ]
   },
-  "stack": { "titulo": "Stack" },
+  "stack": {
+    "titulo": "Stack"
+  },
   "educacion": {
     "titulo": "Education",
     "items": [
@@ -140,9 +170,9 @@
       }
     ]
   },
- "experiencia": {
-  "titulo": "Experience",
-  "proyectosLabel": "Some projects I've designed:",
+  "experiencia": {
+    "titulo": "Experience",
+    "proyectosLabel": "Some projects I've designed:",
     "items": [
       {
         "titulo": "UX/UI Designer — Frontend Developer",
@@ -158,7 +188,9 @@
       {
         "titulo": "Project Manager",
         "empresa": "Ministry of ICT | Innpulsa | Universidad ICESI",
-        "descripcion": ["Mid-level project lead, responsible for managing the activities carried out by designers and developers to deliver, within the established timelines, the 74 minimum viable products that were part of Cycle 2 of the Apps.Co Project — Digital Product Phase."]
+        "descripcion": [
+          "Mid-level project lead, responsible for managing the activities carried out by designers and developers to deliver, within the established timelines, the 74 minimum viable products that were part of Cycle 2 of the Apps.Co Project — Digital Product Phase."
+        ]
       },
       {
         "titulo": "Freelance",
@@ -181,13 +213,34 @@
           "Collaborated with developers to ensure design integrity was maintained throughout the development phase."
         ],
         "proyectos": [
-          { "nombre": "staterallc.com", "url": "https://staterallc.com" },
-          { "nombre": "foodienotachef.com", "url": "https://foodienotachef.com" },
-          { "nombre": "meritmatch.io", "url": "https://meritmatch.io" },
-          { "nombre": "integrationsocial.com", "url": "https://integrationsocial.com" },
-          { "nombre": "tactiq-bizzell.us", "url": "https://tactiq-bizzell.us" },
-          { "nombre": "dealerautopilot.com", "url": "https://dealerautopilot.com" },
-          { "nombre": "Kognitiiv AI (SaaS)", "url": "https://www.figma.com/design/8i2iDmf3YPZlwjV21vyNjP/Kognitiiv-SaaS?node-id=0-1&t=BC7LlJrJuWLShXFx-1" }
+          {
+            "nombre": "staterallc.com",
+            "url": "https://staterallc.com"
+          },
+          {
+            "nombre": "foodienotachef.com",
+            "url": "https://foodienotachef.com"
+          },
+          {
+            "nombre": "meritmatch.io",
+            "url": "https://meritmatch.io"
+          },
+          {
+            "nombre": "integrationsocial.com",
+            "url": "https://integrationsocial.com"
+          },
+          {
+            "nombre": "tactiq-bizzell.us",
+            "url": "https://tactiq-bizzell.us"
+          },
+          {
+            "nombre": "dealerautopilot.com",
+            "url": "https://dealerautopilot.com"
+          },
+          {
+            "nombre": "Kognitiiv AI (SaaS)",
+            "url": "https://www.figma.com/design/8i2iDmf3YPZlwjV21vyNjP/Kognitiiv-SaaS?node-id=0-1&t=BC7LlJrJuWLShXFx-1"
+          }
         ]
       }
     ]
@@ -196,5 +249,451 @@
     "disenado": "Designed in",
     "desarrollado": "Developed in",
     "derechos": "All rights reserved"
+  },
+  "casos": {
+    "ui": {
+      "volver": "Back to projects",
+      "rol": "My role",
+      "cliente": "Client",
+      "periodo": "Period",
+      "region": "Region",
+      "herramientas": "Tools",
+      "pantallas": "Product screens",
+      "entregue": "What I delivered",
+      "verBehance": "View the project on Behance",
+      "verFigma": "View project on Figma",
+      "cierreTitulo": "Have a similar project?",
+      "cierreTexto": "Tell me what you need and we'll find where to start.",
+      "agendar": "Book a call",
+      "siguiente": "Next project",
+      "pasoAria": "Go to step",
+      "agencia": "Agency",
+      "verSitio": "View live page",
+      "pantallasDiseno": "Screens and design system"
+    },
+    "asavirtual": {
+      "name": "ASAVirtual",
+      "metaTitle": "ASAVirtual — case study | Brayan Albadam",
+      "metaDescription": "A digital learning product for farmers in remote areas: courses that can be downloaded and viewed offline, with digital literacy tutorials.",
+      "tagline": "ASAVirtual is a project that offers a range of digital tools that make learning about regenerative agriculture practical, accessible and close to people. The project was based on designing and implementing the add-ons to the online courses and bringing knowledge closer to producers, technicians and rural communities across El Salvador, Guatemala, Honduras and Mexico.",
+      "rol": "UX/UI design and frontend implementation",
+      "cliente": "CRS",
+      "periodo": "April 2022 – August 2023",
+      "region": "El Salvador, Honduras, Guatemala and Mexico",
+      "herramientas": "Figma, Canvas LMS, HTML, CSS",
+      "retoTitulo": "The challenge",
+      "reto": "Design a digital learning product for farmers in El Salvador, Honduras, Guatemala and Mexico who live in remote areas. They needed to be able to access the materials offline and download agriculture content. The product also had to teach people how to use technology, with tutorials, frequently asked questions and an orientation space, so they could learn without in-person help.",
+      "storyTitulo": "How I worked on it",
+      "pasos": [
+        {
+          "titulo": "Understand the journey",
+          "texto": "I designed user flows, task flows and use cases for the PRM learning system and its courses, so each journey led to the learning goal."
+        },
+        {
+          "titulo": "Test with farmers",
+          "texto": "I ran usability tests with the Learning Experience team to see how farmers used the platform and to identify what to improve."
+        },
+        {
+          "titulo": "Design in Figma",
+          "texto": "I created and updated the interfaces in Figma, adjusting them together with the Learning Experience team as the tests progressed."
+        },
+        {
+          "titulo": "Bring it to Canvas",
+          "texto": "I led the frontend implementation in Canvas LMS with HTML and CSS, so what was designed and what shipped were the same. I also integrated data through APIs and managed CSV records."
+        }
+      ],
+      "decisionesTitulo": "What I decided and why",
+      "decisiones": [
+        {
+          "titulo": "Courses that could be downloaded and viewed offline",
+          "texto": "Farmers live in remote areas and the connection doesn't always reach them. That's why the content could be downloaded in ePub or PDF format, and tutorials were included to explain how to view it without internet."
+        },
+        {
+          "titulo": "Digital literacy lived inside the product",
+          "texto": "Many users had little experience with technology. Together with the Learning Experience team, we included tutorials, frequently asked questions and an orientation space so the course itself taught them how to use it."
+        },
+        {
+          "titulo": "One clear action per screen",
+          "texto": "Large buttons with text and an icon, and a single path: Previous, Next and the modules. This way nobody got lost the first time they used a platform."
+        }
+      ],
+      "entregables": [
+        "User flows, task flows and use cases",
+        "Usability testing",
+        "Interfaces in Figma",
+        "Implementation in Canvas LMS (HTML and CSS)",
+        "Data integration through APIs and CSV records"
+      ],
+      "agencia": "We Are Angular"
+    },
+    "stryde": {
+      "name": "Stryde",
+      "metaTitle": "Stryde — Brand, UX/UI and online store | Brayan Albadam",
+      "metaDescription": "Personal project: creating the Stryde brand, UX/UI design of a sportswear store in Figma, and frontend development together with Claude.",
+      "tagline": "Stryde is a personal project for my portfolio: a technical sportswear brand I created from scratch, with its identity, the online store design in Figma and the frontend development, working end to end together with Claude.",
+      "rol": "Brand design, UX/UI and frontend development",
+      "cliente": "Personal project (concept)",
+      "herramientas": "Figma, Claude, Next.js, Vercel",
+      "retoTitulo": "The challenge",
+      "reto": "I wanted to take a digital product from start to finish on my own: create a premium sportswear brand, design its online store and publish it working, using Claude as a development partner. The challenge was making brand, design and code feel like one thing, faithful to one idea: technical that looks premium, aesthetic that performs on the field.",
+      "storyTitulo": "How I worked on it",
+      "pasos": [
+        {
+          "titulo": "Define the brand",
+          "texto": "I started with the essence: mission, vision and three values (precision, performance and authenticity), positioned between technical performance and accessible luxury. Then I defined who Stryde speaks to: three athlete profiles between 22 and 45."
+        },
+        {
+          "titulo": "Create the identity",
+          "texto": "I designed the logo in its versions on black, white, volt and cold blue, and built a palette of four color families (Stryde Black, Stryde White, Volt and Cold Blue), each with hover and active states and its accessibility contrast."
+        },
+        {
+          "titulo": "Build the component system",
+          "texto": "In Figma I built the library: web and mobile navigation, buttons with their states, tags, size and color selectors, product cards, newsletter signup and footer."
+        },
+        {
+          "titulo": "Take it to a live store",
+          "texto": "With the web and mobile design ready, I developed the frontend together with Claude, iterating from Figma to a working Next.js site published on Vercel."
+        }
+      ],
+      "decisionesTitulo": "What I decided and why",
+      "decisiones": [
+        {
+          "titulo": "A single accent color",
+          "texto": "I used volt green as the only accent over black and white backgrounds, with cold blue as support. That way the product and the photos take center stage, and the brand feels sporty and premium at once."
+        },
+        {
+          "titulo": "Accessibility from the palette",
+          "texto": "Every color has its hover and active states and its documented contrast, most of them AAA, so buttons and text read well from the very first design."
+        },
+        {
+          "titulo": "A product page built to decide",
+          "texto": "The product page gathers what you need to decide without leaving it: colors and sizes, a low-stock notice, a member benefit, shipping and returns, and the garment's technical specs."
+        }
+      ],
+      "entregables": [
+        "Brand essence, target audience and logo",
+        "Color palette with states and contrast",
+        "Component library in Figma",
+        "Web and mobile design: home, category and product page",
+        "Store developed with Claude and published on Vercel"
+      ]
+    },
+    "bancolombia": {
+      "name": "Bank Design Bancolombia",
+      "metaTitle": "Bank Design 2023 Bancolombia — UX/UI for older adults | Brayan Albadam",
+      "metaDescription": "Bancolombia Bank Design 2023 contest: UX/UI redesign of the web virtual branch to improve accessibility for older adults, using Design Thinking.",
+      "tagline": "My entry in Bancolombia's Bank Design 2023 contest: I used Design Thinking to improve the accessibility of the web virtual branch for older adults, from research to prototype.",
+      "rol": "UX/UI design: research, components, style guide and prototyping",
+      "cliente": "Bancolombia, Bank Design 2023 contest",
+      "periodo": "September – October 2023",
+      "herramientas": "Figma",
+      "retoTitulo": "The challenge",
+      "reto": "The contest asked to improve the experience of Bancolombia's virtual branch on the web. I chose to focus on accessibility for older adults: helping them find what they need, read comfortably and complete their transactions without relying on anyone.",
+      "storyTitulo": "How I worked on it",
+      "pasos": [
+        {
+          "titulo": "Empathize with people",
+          "texto": "I chose a survey as the research method to learn users' needs, opinions and ideas. I asked about how often they use the platform, what feels easy or hard, navigation, the dynamic key on their phone, online help, QR payments and personalization."
+        },
+        {
+          "titulo": "Organize the information",
+          "texto": "I defined the information architecture with eight main sections: home, products, transfers, payments, security, documents, product requests and a dedicated accessibility section."
+        },
+        {
+          "titulo": "Define the visual system",
+          "texto": "I started from the corporate colors and added a second palette of six dynamic colors, meant to give the interface more rhythm and meet accessibility requirements."
+        },
+        {
+          "titulo": "Build components and interface",
+          "texto": "I adjusted the components (menu, balances, queries, messages and quick access), documented their measurements, and built the interface and prototype of the virtual branch with the changes the research led to."
+        }
+      ],
+      "decisionesTitulo": "What I decided and why",
+      "decisiones": [
+        {
+          "titulo": "Accessibility inside the main menu",
+          "texto": "I placed an Accessibility section at the same level as Products or Payments, with options such as higher contrast and larger text, night mode, text to speech, notification sounds and a help guide. People find it without having to look for it."
+        },
+        {
+          "titulo": "Dynamic colors for account status",
+          "texto": "I used the dynamic palette to show the status of accounts and notices at a glance, instead of relying only on reading numbers."
+        },
+        {
+          "titulo": "Simpler transaction flows",
+          "texto": "I simplified the steps of transactions and documented exact measures and spacing, so the interface stays clear and consistent across every screen."
+        }
+      ],
+      "entregables": [
+        "User research with a survey",
+        "Information architecture",
+        "Style guide and color palette",
+        "Component library with measurements",
+        "Interface and prototype of the web virtual branch"
+      ]
+    },
+    "kognitiiv": {
+      "name": "Kognitiiv AI",
+      "metaTitle": "Kognitiiv.ai — Brand, landing and AI SaaS product | Brayan Albadam",
+      "metaDescription": "Design of the brand, landing page and product of Kognitiiv.ai, a SaaS platform with an AI brain divided into areas, created at Innovative MOJO.",
+      "tagline": "Kognitiiv.ai is Innovative MOJO's own product: an AI brain divided into areas, each with a specific function. I designed the brand, the landing page, the flows and the product interfaces.",
+      "rol": "Brand, landing, flows and product interface design",
+      "cliente": "Innovative MOJO (the agency's own product)",
+      "herramientas": "Figma",
+      "retoTitulo": "The challenge",
+      "reto": "The product had an idea that is hard to explain: an AI brain that brings together several agents, each in charge of a different business function such as sales, marketing, operations, reception, training and IT support. My job was to make that idea clear and easy to use, from the brand and the landing page to the product.",
+      "storyTitulo": "How I worked on it",
+      "pasos": [
+        {
+          "titulo": "Shape the concept",
+          "texto": "I took the brain as the central metaphor. Each agent is named after a brain area and has a clear role: Prefrontal (sales), Broca (marketing), Cerebellum (operations), Thalamus (reception and calls), Hippocampus (training and knowledge) and Occipital (IT support). That idea guides the brand and the landing page."
+        },
+        {
+          "titulo": "Map flows and architecture",
+          "texto": "I drew the login flow and the product architecture: new chat by voice or text, history, integrations and settings organized into General, Notifications, Data and Security, plus help."
+        },
+        {
+          "titulo": "Sketch the structure",
+          "texto": "With wireframes I defined the sidebar, the chat history with its actions and the home screen, on desktop and mobile."
+        },
+        {
+          "titulo": "Design the interface",
+          "texto": "I turned the structure into interface: login, integrations with tools like Twilio, Zapier, Salesforce, GitHub, Jira and Zendesk, plans and billing, and account security."
+        }
+      ],
+      "decisionesTitulo": "What I decided and why",
+      "decisiones": [
+        {
+          "titulo": "The brain at the center of the experience",
+          "texto": "On the home screen the brain sits in the center and offers two direct entry points, Kognitiiv Voice and Kognitiiv Chat. That way the product makes sense from the first moment."
+        },
+        {
+          "titulo": "Every agent with its name and function in sight",
+          "texto": "On the landing page, each area appears as a card with its name, its role and what it does, so visitors understand which agent solves what."
+        },
+        {
+          "titulo": "Tidy settings and clear security",
+          "texto": "Settings are grouped into tabs and security gathers two-step verification, signed-in devices and account deletion, which is kept apart and in red to avoid mistakes."
+        }
+      ],
+      "entregables": [
+        "Kognitiiv.ai brand",
+        "Waitlist landing page",
+        "Login flow and product architecture",
+        "Wireframes on desktop and mobile",
+        "Product interfaces: login, integrations, billing and security"
+      ]
+    },
+    "integrationsocial": {
+      "name": "Integration Social",
+      "metaTitle": "Integration Social — UI design for an all-in-one communication site | Brayan Albadam",
+      "metaDescription": "UI design in Figma for the Integration Social website, a platform that centralizes customer communication through SMS, email, calls and social media. A client of Innovative MOJO.",
+      "tagline": "UI design for the Integration Social website, a platform that brings businesses' communication with their customers through SMS, email, calls and social media into one place.",
+      "rol": "Website UI design",
+      "cliente": "Integration Social (a client of Innovative MOJO)",
+      "herramientas": "Figma",
+      "retoTitulo": "The challenge",
+      "reto": "Integration Social offers a lot in a single product: SMS messages, social media, email and calls, plus integrations, customer management and appointment scheduling. The site had to explain that offer clearly and lead visitors to a next step, whether trying the platform for free or booking a demo.",
+      "storyTitulo": "How I worked on it",
+      "pasos": [
+        {
+          "titulo": "Understand the offer",
+          "texto": "I started from what the platform does: centralize customer communication through SMS, email, calls and social media, with automation and AI-powered replies. The home page's main messages came from there."
+        },
+        {
+          "titulo": "Organize the content",
+          "texto": "I organized each page into clear blocks: a header with the proposal and the free trial button, the mission and vision, what the product does, its features with icons, the company's values and contact."
+        },
+        {
+          "titulo": "Add pages that convert",
+          "texto": "I designed supporting pages that each have a specific goal, such as the product page, plans and publications, contact, login and the reputation scan tool, which is explained in three steps and ends with a call to action."
+        },
+        {
+          "titulo": "Adapt it to mobile",
+          "texto": "I brought the design to small screens, stacking the blocks in a single column and keeping the main buttons visible."
+        }
+      ],
+      "decisionesTitulo": "What I decided and why",
+      "decisiones": [
+        {
+          "titulo": "One highlighted action",
+          "texto": "I used the brand orange almost only for the main buttons, like the free trial or the scan, so the most important action stands out right away."
+        },
+        {
+          "titulo": "Headlines with highlighted words",
+          "texto": "In the headlines I highlighted key words in green, blue or orange, so anyone skimming the page understands what each section is about."
+        },
+        {
+          "titulo": "The product in plain sight",
+          "texto": "I showed the platform's dashboard in the header and sections, and presented features with icons and short texts, so the offer is understood without reading long paragraphs."
+        }
+      ],
+      "entregables": [
+        "Website UI design in Figma",
+        "Home page and company page",
+        "Product, publications, contact and login pages",
+        "Business visibility scan page",
+        "Mobile version"
+      ]
+    },
+    "fluity": {
+      "name": "Fluity",
+      "metaTitle": "Fluity — Fintech app for personal finance and investing | Brayan Albadam",
+      "metaDescription": "Personal project: UX/UI design of Fluity, a fintech app to save, simulate loans, invest (including cryptocurrencies) and make transfers, using Design Thinking.",
+      "tagline": "Fluity is a personal project for my portfolio: a fintech app to manage money, save, simulate a loan, invest in stocks and cryptocurrencies and make transfers, worked on with Design Thinking.",
+      "rol": "UX research, flows and app UI design",
+      "cliente": "Personal project (concept)",
+      "herramientas": "Figma",
+      "retoTitulo": "The challenge",
+      "reto": "I wanted to design a financial app that brings savings, credit, investments and transfers into one place, and that feels clear and trustworthy to someone who isn't a finance expert. All of it, from research to the final interface, following a Design Thinking process.",
+      "storyTitulo": "How I worked on it",
+      "pasos": [
+        {
+          "titulo": "Research the sector",
+          "texto": "I started with market research: according to Statista, fintech users in Latin America are estimated at 284.51 million, and Finnovista reports that the region went from 1,166 to 2,482 platforms in a little over three years. Deloitte points to lack of trust and the need for financial education as challenges for the sector."
+        },
+        {
+          "titulo": "Structure the app",
+          "texto": "I defined the information architecture with six areas: access, main screen, savings, investments, transfers and payments, and user profile, each with its own inner screens."
+        },
+        {
+          "titulo": "Map the flow and sketch",
+          "texto": "I drew the user flow, from opening the app and signing up (by email or social accounts) to connecting the bank account, and took it to low-fidelity wireframes."
+        },
+        {
+          "titulo": "Create the design system",
+          "texto": "I defined the palette: cyan and white as primaries over a midnight blue background, violet and yellow as secondaries, and green and red for states. With it I built the component library: navigation, buttons with their states, forms, cards, selectors and confirmation messages."
+        },
+        {
+          "titulo": "Design the interface",
+          "texto": "I turned the wireframes into a dark interface with cyan accents, designed to show the state of your money at a glance and reach every feature in a few taps."
+        }
+      ],
+      "decisionesTitulo": "What I decided and why",
+      "decisiones": [
+        {
+          "titulo": "A dashboard that answers instantly",
+          "texto": "The main screen shows available money with its change, shortcuts to savings, investments, transfers and remittances, a statistics chart and the latest transactions."
+        },
+        {
+          "titulo": "One visual language for everything",
+          "texto": "I used a midnight blue background, cyan borders and accents and a violet gradient on the main cards, with green and red reserved for gains and losses, so color always communicates something."
+        },
+        {
+          "titulo": "Trust and financial education",
+          "texto": "Since the research pointed to distrust and lack of financial education, I included frequently asked questions and tutorials in the user profile, and made the step of connecting the bank account explicit, with a limited main screen until it is connected."
+        }
+      ],
+      "entregables": [
+        "Market and UX research",
+        "Information architecture",
+        "User flow and wireframes",
+        "Design system: palette and component library",
+        "App interface: sign up, dashboard, savings and investments",
+        "Documented Design Thinking process"
+      ]
+    },
+    "statera": {
+      "name": "Statera",
+      "metaTitle": "Statera Systems Solutions — Website UI redesign | Brayan Albadam",
+      "metaDescription": "UI redesign of the Statera Systems Solutions (Triple-S) website, a company that delivers technology services and solutions for mission-critical operations. A client of Innovative MOJO.",
+      "tagline": "UI redesign of the Statera Systems Solutions (Triple-S) website, a company that delivers technology services and solutions for mission-critical operations to defense, intelligence and industry clients.",
+      "rol": "Website UI redesign",
+      "cliente": "Statera Systems Solutions (a client of Innovative MOJO)",
+      "herramientas": "Figma",
+      "retoTitulo": "The challenge",
+      "reto": "Statera, whose name means balance, offers complex technology solutions: next-generation computing, trusted architectures, cybersecurity, blockchain and intelligence, for defense, intelligence and industry clients. The site had to convey seriousness and trust, and make very technical content easy to scan.",
+      "storyTitulo": "How I worked on it",
+      "pasos": [
+        {
+          "titulo": "Understand the company",
+          "texto": "I started from the idea behind the company's name: balance. Triple-S breaks down technology silos to balance systems and improve their performance, and its mission is to help clients accomplish their objectives through balanced approaches. That guided the home page's message."
+        },
+        {
+          "titulo": "Organize the capabilities",
+          "texto": "I organized the offering into five pillars: distributed infrastructure, trusted architectures, advanced engineering, next-generation computing and multidisciplinary intelligence, and presented them on the Solutions page with a graphic that ties them together."
+        },
+        {
+          "titulo": "Detail each solution",
+          "texto": "For topics like Zero Trust, blockchain and cybersecurity I designed pages with the same structure: title, short explanation, list of capabilities, image and technology partners."
+        },
+        {
+          "titulo": "Add clients and talent",
+          "texto": "I completed the site with pages for those who trust the company, like Defense, with the seals of the institutions it supports, and for those who want to join, like Life at Triple-S and Careers."
+        }
+      ],
+      "decisionesTitulo": "What I decided and why",
+      "decisiones": [
+        {
+          "titulo": "A deep burgundy as the base",
+          "texto": "I used burgundy in the header, buttons and footer, over white sections, to convey sobriety and authority without losing clarity."
+        },
+        {
+          "titulo": "A menu always at hand",
+          "texto": "I kept a fixed menu bar on the right edge of every page, so you can navigate from anywhere without interrupting your reading."
+        },
+        {
+          "titulo": "Technical content that's easy to scan",
+          "texto": "I split long texts into blocks with a title, a short paragraph, a checklist and an image, alternating sides, so people skimming the page quickly find what they need."
+        }
+      ],
+      "entregables": [
+        "Website UI redesign in Figma",
+        "Home page",
+        "Solutions pages and their details (Zero Trust, blockchain, cybersecurity)",
+        "Defense and clients page",
+        "Talent pages: Life at Triple-S and Careers"
+      ]
+    },
+    "nui": {
+      "name": "NUÍ App",
+      "metaTitle": "NUÍ App — WordPress landing page development | Brayan Albadam",
+      "metaDescription": "WordPress and Elementor development of the NUÍ landing page, an app for the food service industry, with a contact form connected to Pipedrive. Client of We Are Angular.",
+      "tagline": "Landing page for NUÍ, an app for the food service industry. I took part in some of the UI design and mainly handled the WordPress development, with the contact form connected to Pipedrive.",
+      "rol": "WordPress development and UI design (partial)",
+      "cliente": "NUÍ (client of We Are Angular)",
+      "herramientas": "WordPress, Elementor, Pipedrive",
+      "retoTitulo": "The challenge",
+      "reto": "NUÍ offers an app for the food service industry and needed a page that explained its offer, showed the app and captured leads. My part was turning the design into a working WordPress page and connecting the form to the client's CRM.",
+      "storyTitulo": "How I worked on it",
+      "pasos": [
+        {
+          "titulo": "Contributing to the UI design",
+          "texto": "I took part in some of the landing page's interface design, working with the agency team on a dark green visual system with lime accents."
+        },
+        {
+          "titulo": "Building the page in Elementor",
+          "texto": "I built the landing page in WordPress with Elementor, section by section: header, the app and its indicators, membership, benefits and contact."
+        },
+        {
+          "titulo": "Connecting the form to Pipedrive",
+          "texto": "I installed Pipedrive and connected it to the contact form, so the details of everyone who writes go straight into the client's CRM."
+        },
+        {
+          "titulo": "Publishing the page",
+          "texto": "I left the landing page implemented and live, ready to receive leads."
+        }
+      ],
+      "decisionesTitulo": "What I decided and why",
+      "decisiones": [
+        {
+          "titulo": "The app as the protagonist",
+          "texto": "I showed the app in the header and in every block with screens of the product, so visitors understand what it does before they read."
+        },
+        {
+          "titulo": "Contact with no extra steps",
+          "texto": "I connected the form directly to Pipedrive, so every contact is recorded without manual work for the client's team."
+        },
+        {
+          "titulo": "Dark green with lime accents",
+          "texto": "I kept the dark background with the brand's lime accents on titles and buttons, so calls to action stand out across the page."
+        }
+      ],
+      "entregables": [
+        "Landing page development in WordPress with Elementor",
+        "Partial participation in the UI design",
+        "Contact form connected to Pipedrive",
+        "Page implemented and published"
+      ]
+    }
   }
 }

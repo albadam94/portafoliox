@@ -3,6 +3,9 @@ import React, { useRef, useState, useEffect } from "react";
 import Image from "next/image";
 import { motion, useScroll, useTransform } from "framer-motion";
 import { useTranslations } from "next-intl";
+import { Link } from "@/i18n/navigation";
+import { useCaseTransition } from "./case-study/CaseTransition";
+import { getCase } from "@/data/case-studies";
 
 const getMobileImageUrl = (webUrl) => {
   return webUrl.replace("web.webp", "mobile.webp");
@@ -23,6 +26,23 @@ const ProjectCard = ({ proyecto, index, verProyecto }) => {
   const cardRef = useRef(null);
   const isMobile = useIsMobile();
 
+  // Caso de estudio (solo si el proyecto tiene slug y está publicado)
+  const { start } = useCaseTransition();
+  const btnRef = useRef(null);
+  const caso = proyecto.slug ? getCase(proyecto.slug) : null;
+  const caseHref = `/proyectos/${proyecto.slug}`;
+  const btnClass =
+    "inline-flex items-center justify-center font-['Geist'] font-semibold transition-all duration-200 hover:bg-gray-100";
+  const btnStyle = {
+    fontSize: "14px",
+    height: "46px",
+    paddingLeft: "28px",
+    paddingRight: "28px",
+    borderRadius: "10px",
+    backgroundColor: "#ffffff",
+    color: "#08090B",
+  };
+
   const { scrollYProgress } = useScroll({
     target: cardRef,
     offset: ["start start", "end start"],
@@ -40,6 +60,7 @@ const ProjectCard = ({ proyecto, index, verProyecto }) => {
     <div
       ref={cardRef}
       className="sticky top-0 overflow-hidden"
+      /* aísla el repintado de cada tarjeta */
       style={{
         height: "100vh",
         width: "100vw",
@@ -54,6 +75,7 @@ const ProjectCard = ({ proyecto, index, verProyecto }) => {
           y: imageY,
           height: "130%",
           top: "-15%",
+          willChange: "transform",
         }}
       >
         <Image
@@ -61,10 +83,11 @@ const ProjectCard = ({ proyecto, index, verProyecto }) => {
           alt={proyecto.title}
           fill
           sizes="100vw"
-          quality={90}
+          quality={75}
           className="object-cover"
           style={{ objectPosition: "center center" }}
-          priority={index < 3}
+          priority={index === 0}
+          loading={index === 0 ? "eager" : "lazy"}
         />
       </motion.div>
 
@@ -158,23 +181,35 @@ const ProjectCard = ({ proyecto, index, verProyecto }) => {
             ))}
           </div>
 
-          <a
-            href={proyecto.link}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center justify-center font-['Geist'] font-semibold transition-all duration-200 hover:bg-gray-100"
-            style={{
-              fontSize: "14px",
-              height: "46px",
-              paddingLeft: "28px",
-              paddingRight: "28px",
-              borderRadius: "10px",
-              backgroundColor: "#ffffff",
-              color: "#08090B",
-            }}
-          >
-            {verProyecto}
-          </a>
+          {caso?.published ? (
+            <Link
+              ref={btnRef}
+              href={caseHref}
+              className={btnClass}
+              style={btnStyle}
+              onClick={(e) => {
+                if (e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+                e.preventDefault();
+                start({
+                  rect: btnRef.current.getBoundingClientRect(),
+                  color: caso.color,
+                  href: caseHref,
+                });
+              }}
+            >
+              {verProyecto}
+            </Link>
+          ) : (
+            <a
+              href={proyecto.link}
+              target="_blank"
+              rel="noopener noreferrer"
+              className={btnClass}
+              style={btnStyle}
+            >
+              {verProyecto}
+            </a>
+          )}
         </div>
       </motion.div>
     </div>
